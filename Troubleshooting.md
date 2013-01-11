@@ -8,7 +8,7 @@
 
 ### "Error in library(shiny) : there is no package called 'shiny'"
 
-Make sure that Shiny is install site-wide:<br/>
+Make sure that Shiny is installed site-wide:<br/>
 ```
 sudo su - -c "R -e \"install.packages('shiny', repos='http://cran.rstudio.com/')\""
 ```
