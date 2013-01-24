@@ -33,7 +33,11 @@ sudo mkdir -p /var/shiny-server/log
 
 # Start Shiny
 sudo start shiny-server
+
+# Optional: Install examples to test
+sudo cp -R /usr/local/lib/R/site-library/shiny/examples /var/shiny-server/www/
 ```
+Now open a browser to `http://<hostname>:3838/examples/` and see if they work.
 
 ## Ubuntu 12.04
 The same as above, except when installing R this line:
