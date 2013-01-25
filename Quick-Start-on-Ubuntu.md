@@ -1,7 +1,7 @@
 Complete list of instructions for installing Shiny Server and its prerequisites on Ubuntu.
 
 ## Ubuntu 12.10
-```
+```bash
 # Install Node.js
 sudo apt-get install software-properties-common python-software-properties python g++ make
 sudo add-apt-repository ppa:chris-lea/node.js
