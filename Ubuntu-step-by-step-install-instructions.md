@@ -7,7 +7,7 @@ sudo apt-get update
 sudo apt-get install software-properties-common python-software-properties python g++ make
 sudo add-apt-repository ppa:chris-lea/node.js
 sudo apt-get update
-sudo apt-get install nodejs npm
+sudo apt-get install nodejs
 
 # Install R
 sudo add-apt-repository 'deb http://cran.rstudio.com/bin/linux/ubuntu quantal/'
