@@ -51,7 +51,8 @@ sudo wget\
 # sudo wget\
 #  https://raw.github.com/rstudio/shiny-server/master/config/init.d/redhat/shiny-server\
 #  -O /etc/init.d/shiny-server
-#sudo chmod 755 /etc/init.d/shiny-server
+# sudo chmod 755 /etc/init.d/shiny-server
+# sudo chkconfig --add shiny-server
 
 # Create a system account to run Shiny apps
 sudo useradd -r shiny
@@ -67,4 +68,4 @@ sudo start shiny-server
 sudo cp -R /usr/lib64/R/library/shiny/examples /var/shiny-server/www/
 ```
 
-Now open a browser to `http://<hostname>:3838/examples/` and see if they work.
+Now open a browser to `http://<hostname>:3838/examples/` and see if they work. Keep in mind that port 3838 will need to be open on any firewall on or in front of your machine.
