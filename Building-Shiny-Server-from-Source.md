@@ -17,7 +17,7 @@ Finally, you must install the Shiny package in the system-wide library. One way 
 sudo su - -c "R -e \\"install.packages('shiny', repos='http://cran.rstudio.com/')\\""
 ```
 
-# Installation
+## Installation
 
 
 
