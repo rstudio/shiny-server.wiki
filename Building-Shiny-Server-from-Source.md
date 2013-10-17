@@ -68,7 +68,7 @@ Once Python has been properly set, the command `$PYTHON --version` should echo `
 
 ### How do I set the `cmake` Python Version?
 
-The [answer above](#what-if-python-26-or-27-isnt-installed-or-isnt-the-default) should solve this issue for most people. If you properly set `PYTHON` before running cmake, it's less likely you'll have any problems. However, some distributions are known to be a bit more stubborn about letting you override the default version of Python. In these cases, you may need to do some extra work to make your system default to using Python 2.6 or 2.7, if just while installing Shiny Server.
+The [answer above](https://github.com/rstudio/shiny-server/wiki/Building-Shiny-Server-from-Source#what-if-python-26-or-27-isnt-installed-or-isnt-the-default) should solve this issue for most people. If you properly set `PYTHON` before running cmake, it's less likely you'll have any problems. However, some distributions are known to be a bit more stubborn about letting you override the default version of Python. In these cases, you may need to do some extra work to make your system default to using Python 2.6 or 2.7, if just while installing Shiny Server.
 
 The easiest way to go about this is to add a reference to the desired version of Python earlier in your `$PATH` than Python is currently. Often times, `/usr/local/bin/` is earlier in the list of `$PATH` directories than the default locations for `python`. If so, you can create a link to the desired version of python in `/usr/local/bin` using the following command, after first checking to ensure that you won't overwrite anything stored at `/usr/local/bin/python`:
 
@@ -83,4 +83,3 @@ You can then try the `cmake` step above again -- hopefully with more success thi
 Some distributions may not have an appropriate version of `cmake` available in their package repository. In this case, `cmake` must be built from source.
 
 //TODO
-
