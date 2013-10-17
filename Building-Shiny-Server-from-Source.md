@@ -19,10 +19,68 @@ sudo su - -c "R -e \\"install.packages('shiny', repos='http://cran.rstudio.com/'
 
 ## Installation
 
+Once all of the prerequisites have been satisfied, you can use the following commands to download and install Shiny Server.
 
+```bash
+# Clone the repository from GitHub
+git clone https://github.com/rstudio/shiny-server.git
 
-## Building cmake
+# Get into a temporary directory in which we'll build the project
+cd shiny-server
+mkdir tmp
+cd tmp
+
+# See the "Python" section below if your default python version is not 2.6 or 2.7. 
+PYTHON=`which python`
+
+# Check the version of Python. If it's not 2.6.x or 2.7.x, see the Python section below.
+$PYTHON --version
+
+# Use cmake to prepare the make step. Modify the "--DCMAKE_INSTALL_PREFIX"
+# if you wish the install the software at a different location.
+cmake --DCMAKE_INSTALL_PREFIX=/usr/local -DPYTHON="$PYTHON" ../
+# Get an error here? Check the "How do I set the cmake Python version?" question below
+
+# Compile the project and get all dependencies from npm
+make
+mkdir ../build
+(cd .. && bin/npm --python="$PYTHON" install)
+
+# Install the software at the predefined location
+sudo make install
+```
+
+## Frequently Asked Questions
+
+### What if Python 2.6 or 2.7 isn't installed or isn't the default?
+
+The `cmake ...` line above requires that the `PYTHON` environment variable be set to an installation of Python 2.6.x or 2.7.x (no older, no newer). Many Linux distributions maintain multiple versions of Python in their repositories. Some older distributions will default to an older version of Python but also provide a `python26` package for Python 2.6. Some newer distributions will default to Python 3, but provide a `python2` package for Python 2.7. It's very likely that some package repository hosts either Python 2.6 or 2.7 for your distribution.
+
+Once Python 2.6 or 2.7 is installed on your system, it still may be necessary to distinguish which version of Python should be used, as the default may be an older or newer version. To do this, you can alter the line above which sets Python to either
+
+```bash
+PYTHON=`which python2`
+#   ...OR...
+PYTHON=`which python26`
+```
+
+Once Python has been properly set, the command `$PYTHON --version` should echo `Python 2.6.x` or `Python 2.7.x`.
+
+### How do I set the `cmake` Python Version?
+
+The [answer above](#what-if-python-26-or-27-isnt-installed-or-isnt-the-default) should solve this issue for most people. If you properly set `PYTHON` before running cmake, it's less likely you'll have any problems. However, some distributions are known to be a bit more stubborn about letting you override the default version of Python. In these cases, you may need to do some extra work to make your system default to using Python 2.6 or 2.7, if just while installing Shiny Server.
+
+The easiest way to go about this is to add a reference to the desired version of Python earlier in your `$PATH` than Python is currently. Often times, `/usr/local/bin/` is earlier in the list of `$PATH` directories than the default locations for `python`. If so, you can create a link to the desired version of python in `/usr/local/bin` using the following command, after first checking to ensure that you won't overwrite anything stored at `/usr/local/bin/python`:
+
+```bash
+sudo ln -s $PYTHON /usr/local/bin/python
+```
+
+You can then try the `cmake` step above again -- hopefully with more success this time. You'll likely want to remove this link when the installation is complete using `sudo rm /usr/local/bin/python`.
+
+### What if a sufficiently recent version of `cmake` isn't available?
 
 Some distributions may not have an appropriate version of `cmake` available in their package repository. In this case, `cmake` must be built from source.
 
 //TODO
+
