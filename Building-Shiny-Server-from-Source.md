@@ -11,6 +11,16 @@ The following software must be available on the system before continuing:
  - `git`
  - `R-base-devel` - Many distributions provide two packages when distributing R: one for base R and one "devel" package which is helpful in building extra packages, among other things. In addition to base R, Shiny Server requires many of the components typically included in the "devel" packages, such as `libpng` and `libjpg`. If you're on a platform that doesn't have such a "devel" package, be sure to include these components when installing R.
 
+Finally, you must install the Shiny package in the system-wide library. One way to do that is the following command:
+
+```bash
+sudo su - -c "R -e \\"install.packages('shiny', repos='http://cran.rstudio.com/')\\""
+```
+
+# Installation
+
+
+
 ## Building cmake
 
 Some distributions may not have an appropriate version of `cmake` available in their package repository. In this case, `cmake` must be built from source.
