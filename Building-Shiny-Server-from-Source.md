@@ -103,9 +103,16 @@ You can then try the `cmake` step above again -- hopefully with more success thi
 
 ### What if a sufficiently recent version of `cmake` isn't available?
 
-Some distributions may not have an appropriate version of `cmake` available in their package repository. In this case, `cmake` must be built from source.
+Shiny Server requires version 2.8.10 or newer of `cmake`. Some distributions will not have this recent of a version of `cmake` available in their repositories. In this case, `cmake` must be built from source. Building `cmake` from source is often as simple as:
 
-//TODO
+```bash
+wget http://www.cmake.org/files/v2.8/cmake-2.8.11.2.tar.gz
+tar xzf cmake-2.8.11.2.tar.gz
+cd cmake-2.8.11.2
+./configure
+make
+sudo make install
+```
 
 ### How can I make Shiny Server start automatically?
 
