@@ -58,7 +58,7 @@ Shiny Server will look for resources in specific locations. Some of these (log d
 
 ```bash
 # Place a shortcut to the shiny-server executable in /usr/bin
-ln -s /usr/local/shiny-server/bin/shiny-server /usr/bin/shiny-server
+sudo ln -s /usr/local/shiny-server/bin/shiny-server /usr/bin/shiny-server
 
 #Create shiny user. On some systems, you may need to specify the full path to 'useradd'
 sudo useradd -r -m shiny
@@ -71,7 +71,7 @@ sudo chown shiny /var/log/shiny-server
 sudo mkdir -p /etc/shiny-server
 ```
 
-At this point, you should be able to follow the [Configuration section](https://github.com/rstudio/shiny-server/tree/binaries#configuration) of the README to begin serving some Shiny applications. If you'd like Shiny Server to start automatically when your machine is booted, see the associated question in the F.A.Q. below.
+At this point, you should be able to follow the [Configuration section](https://github.com/rstudio/shiny-server/tree/binaries#configuration) of the README to begin serving some Shiny applications. You should be able to start the server from the command line by executing `shiny-server`. If you'd like Shiny Server to start automatically when your machine is booted, see the associated question in the F.A.Q. below.
 
 ## Frequently Asked Questions
 
@@ -124,4 +124,6 @@ sudo wget\
   -O /etc/init/shiny-server.conf
 ```
 
-If your distribution does not use upstart, you'll likely need to create an `init.d` script for Shiny Server. We provide some `init.d` scripts [here](https://github.com/rstudio/shiny-server/tree/binaries/config/init.d) that may serve as a useful guide for you, but they may need some modification to work as expected on your distribution. Unfortunately, because the `init.d` files vary from distribution to distribution, we aren't able to provide exhaustive documentation on how to make this work on your particular setup.
+You can then run `sudo start shiny-server` to start Shiny Server.
+
+If your distribution does not use upstart, you'll likely need to create an `init.d` script for Shiny Server. We provide some `init.d` scripts [here](https://github.com/rstudio/shiny-server/tree/binaries/config/init.d) that may serve as a useful guide for you, but they may need some modification to work as expected on your distribution. Unfortunately, because the `init.d` files vary from distribution to distribution, we aren't able to provide exhaustive documentation on how to make this work on your particular setup. Once properly configured, you can run `sudo /etc/init.d/shiny-server start` to manually start Shiny Server.
