@@ -1,6 +1,7 @@
 Complete list of instructions for installing Shiny Server and its prerequisites on Ubuntu.
 
-## Ubuntu 13.04
+## Ubuntu 13.04 (or 12.10, 12.04)
+
 ```bash
 # Install Node.js
 sudo apt-get update
@@ -10,7 +11,7 @@ sudo apt-get update
 sudo apt-get install nodejs
 
 # Install R
-sudo add-apt-repository 'deb http://cran.rstudio.com/bin/linux/ubuntu raring/'
+sudo add-apt-repository "deb http://cran.rstudio.com/bin/linux/ubuntu $(lsb_release -cs)/"
 sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys E084DAB9
 sudo apt-get update
 sudo apt-get install r-base r-base-dev
@@ -39,17 +40,3 @@ sudo start shiny-server
 sudo cp -R /usr/local/lib/R/site-library/shiny/examples /var/shiny-server/www/
 ```
 Now open a browser to `http://<hostname>:3838/examples/` and see if they work.
-
-## Ubuntu 12.10 & 12.04
-The same as above, except when installing R this line:
-```bash
-sudo add-apt-repository 'deb http://cran.rstudio.com/bin/linux/ubuntu raring/'
-```
-must be replaced with this line for Ubuntu 12.10:
-```bash
-sudo add-apt-repository 'deb http://cran.rstudio.com/bin/linux/ubuntu quantal/'
-```
-or with this line for Ubuntu 12.04:
-```bash
-sudo add-apt-repository 'deb http://cran.rstudio.com/bin/linux/ubuntu precise/'
-```
