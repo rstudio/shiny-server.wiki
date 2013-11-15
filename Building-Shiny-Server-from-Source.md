@@ -38,7 +38,7 @@ $PYTHON --version
 
 # Use cmake to prepare the make step. Modify the "--DCMAKE_INSTALL_PREFIX"
 # if you wish the install the software at a different location.
-cmake --DCMAKE_INSTALL_PREFIX=/usr/local -DPYTHON="$PYTHON" ../
+cmake -DCMAKE_INSTALL_PREFIX=/usr/local -DPYTHON="$PYTHON" ../
 # Get an error here? Check the "How do I set the cmake Python version?" question below
 
 # Compile the project and get all dependencies from npm
