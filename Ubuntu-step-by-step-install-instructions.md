@@ -1,5 +1,11 @@
 Complete list of instructions for installing Shiny Server and its prerequisites on Ubuntu.
 
+# THESE INSTRUCTIONS ARE OUT OF DATE AND SHOULD NOT BE USED.
+
+Get the latest instructions and code from http://www.rstudio.com/shiny/server/install-opensource
+
+We'll keep them here for posterity's sake, but you should not be using Shiny Server 0.3.x anymore. 
+
 ## Ubuntu 13.04 (or 12.10, 12.04)
 
 ```bash
