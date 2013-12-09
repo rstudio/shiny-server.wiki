@@ -17,3 +17,11 @@ The scripts at manual.test/phantomjs/* simulate real browsers hitting the URLs i
 ### Mocked
 The script at manual.test/loadtest.js uses raw node.js calls to simluate the traffic a normal browser generates. It uses websockets. Run it with no arguments for usage. Currently it only works with the 01_hello example app that ships with Shiny. This script is capable of generating far more requests than the phantomjs based scripts but since it doesn't act like an actual browser it's not very flexible.
 
+## Miscellaneous Resources
+
+### DevTools
+
+When using `node-webkit-agent` as described above, it's helpful to know what you're looking at. A couple of useful resources from Google:
+
+* [Intro to memory in Node](https://developers.google.com/chrome-developer-tools/docs/memory-analysis-101)
+* [Detailed overview of using DevTools for memory profiling](https://developers.google.com/chrome-developer-tools/docs/javascript-memory-profiling). Be sure to check out the nested Demos.
