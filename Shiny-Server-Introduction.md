@@ -26,9 +26,13 @@ Shiny Server Professional supports various forms of user authentication which ca
 
 You can even change the appearance of the login page using the [`template_dir`](http://rstudio.github.io/shiny-server/latest/#custom-templates) configuration to make your login page look something like this:
 
+![Blue Shiny Server Pro Login](shiny-server-images/blue-login.png)
+
 (Inspired by <a href="http://thibaut.me" target="_blank">Thibaut Courouble</a> and <a href="http://www.premiumpixels.com/freebies/clean-simple-login-form-psd/" target="_blank">Orman Clark</a>.)
 
 Or this:
+
+![Badge Shiny Server Pro Login](shiny-server-images/badge-login.png)
 
 (Inspired by <a href="http://dribbble.com/ionuss" target="_blank"> Ionut Zamfir</a>.)
 
