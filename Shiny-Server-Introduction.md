@@ -1,8 +1,20 @@
+When you're ready to share your Shiny application with others, you'll want it to be housed inside of Shiny Server to give others a way to access it. You can download and install Shiny Server inside your organization so your Shiny app (and whatever data it needs) never have to leave your control.
+
 Shiny Server is the simplest way for data scientists and R users to share their work with colleagues in a controlled environment. Shiny Server allows you to host the Shiny applications you create in a way that allows other users to access and interact with them, even on older web browsers like Internet Explorer 8 and 9. Each application can be configured to be available at its own URL and will be automatically started when it's accessed, and stopped when it's not in use. You can configure Shiny Server to be available only to those within your organization, or to users across the Internet. 
 
 You can use the Community Edition of Shiny Server to begin hosting your Shiny applications, or you can leverage Shiny Server Professional to scale your applications to a broader audience, restrict access to particular applications, or control the resources consumed by your Shiny applications. You can see a full breakdown of the differences between the two editions <a href="http://rstudio.com/shiny/server" target="_blank">here</a>; we'll discuss the features of both editions of Shiny Server in this article. We hope to highlight some features of Shiny Server here, but for a full discussion on how to manage and configure your server, please see the official [Admin Guide](http://rstudio.github.io/shiny-server/latest/).
 
 Shiny Server runs on a variety on Linux distributions. If you're not comfortable with Linux or would prefer to have someone else manage the server on which your Shiny applications are hosted, check out [ShinyApps.io](http://shinyapps.io) to learn about hosting your applications in an environment that is managed and maintained for you. ShinyApps.io allows you to tap into some of the features only available in Shiny Server Professional in a pay-as-you-go model that is more approachable for some organizations.
+
+Shiny Server Professional offers a variety of nice features that build on top of the open source Shiny Server including:
+
+ - A dashboard to help understand the activity on your server (as shown below)
+ - The ability to secure your Shiny applications using SSL (HTTPS)
+ - The ability to control which users are allowed to access which applications
+ - Priority support from RStudio
+ - Controls to fine-tune resource consumption per Shiny application
+
+![Screenshot of the Shiny Server Professional Admin Dashboard](http://www.rstudio.com/images/shiny/server/dashboard.png)
 
 Below we'll demonstrate a few examples of using Shiny Server to make your Shiny applications available in different ways.
 
@@ -36,4 +48,12 @@ Or this:
 
 (Inspired by <a href="http://dribbble.com/ionuss" target="_blank"> Ionut Zamfir</a>.)
 
+### Recap
 
+To recap, Shiny Server is a useful way to share your Shiny applications. It lets you
+
+ - Automatically start and stop your applications as needed on a Linux server
+ - Provide a unique URL for each application
+ - Restrict access to particular applications, if using Shiny Server Professional
+
+If you have any questions or would like more information, please visit [http://www.rstudio.com/shiny/server/](http://www.rstudio.com/shiny/server/) or email us at [mailto:sales@rstudio.com](sales@rstudio.com).
