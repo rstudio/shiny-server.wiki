@@ -32,7 +32,7 @@ cd tmp
 
 # Add the bin directory to the path so we can reference node
 DIR=`pwd`
-PATH=$PATH:$DIR/../bin/
+PATH= $DIR/../bin:$PATH
 
 # See the "Python" section below if your default python version is not 2.6 or 2.7. 
 PYTHON=`which python`
@@ -48,9 +48,9 @@ cmake -DCMAKE_INSTALL_PREFIX=/usr/local -DPYTHON="$PYTHON" ../
 # Recompile the npm modules included in the project
 make
 mkdir ../build
-(cd .. && bin/npm --python="$PYTHON" rebuild)
+(cd .. && ./bin/npm --python="$PYTHON" rebuild)
 # Need to rebuild our gyp bindings since 'npm rebuild' won't run gyp for us.
-(cd .. && ext/node/lib/node_modules/npm/node_modules/node-gyp/bin/node-gyp.js --python="$PYTHON" rebuild)
+(cd .. && ./bin/node ./ext/node/lib/node_modules/npm/node_modules/node-gyp/bin/node-gyp.js --python="$PYTHON" rebuild)
 
 # Install the software at the predefined location
 sudo make install
