@@ -14,7 +14,7 @@ The following software must be available on the system before continuing:
 Finally, you must install the Shiny package in the system-wide library. One way to do that is the following command:
 
 ```bash
-sudo su - -c "R -e \\"install.packages('shiny', repos='http://cran.rstudio.com/')\\""
+sudo su - -c "R -e \"install.packages('shiny', repos='http://cran.rstudio.com/')\""
 ```
 
 ## Installation
@@ -32,7 +32,7 @@ cd tmp
 
 # Add the bin directory to the path so we can reference node
 DIR=`pwd`
-PATH= $DIR/../bin:$PATH
+PATH=$DIR/../bin:$PATH
 
 # See the "Python" section below if your default python version is not 2.6 or 2.7. 
 PYTHON=`which python`
