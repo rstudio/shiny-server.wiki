@@ -14,8 +14,10 @@ The following software must be available on the system before continuing:
 Finally, you must install the Shiny package in the system-wide library. One way to do that is the following command:
 
 ```bash
-sudo su - -c "R -e \"install.packages('shiny', repos='http://cran.rstudio.com/')\""
+sudo su - -c "R -e \"install.packages('shiny', repos='https://cran.rstudio.com/')\""
 ```
+
+Note that you may need to download the package and install it from the command line if you're using an older version of R that doesn't support installation from an HTTPS CRAN repo, or use un-encrypted HTTP (insecure).
 
 ## Installation
 
