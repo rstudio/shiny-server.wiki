@@ -50,8 +50,7 @@ cmake -DCMAKE_INSTALL_PREFIX=/usr/local -DPYTHON="$PYTHON" ../
 # Recompile the npm modules included in the project
 make
 mkdir ../build
-(cd .. && ./bin/npm --python="$PYTHON" rebuild)
-# Need to rebuild our gyp bindings since 'npm rebuild' won't run gyp for us.
+(cd .. && ./bin/npm --python="$PYTHON" install)
 (cd .. && ./bin/node ./ext/node/lib/node_modules/npm/node_modules/node-gyp/bin/node-gyp.js --python="$PYTHON" rebuild)
 
 # Install the software at the predefined location
