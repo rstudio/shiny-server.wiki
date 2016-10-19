@@ -19,7 +19,7 @@ sudo code --user-data-dir=[path-to-home-dir]
 - Now the "Launch" drop-down should have an option for "Attach to process". Choose that.
 - Click ▶ and choose your node process.
 
-Now you can set breakpoints interactively, or insert one into the source code using `debugger;`.
+Your debugger is now attached.
 
 ## Using `--inspect`
 
