@@ -1,4 +1,4 @@
-Starting with Shiny Server 1.5 (and its move to Node v6), it's possible to use an interactive Node.js debugger while developing or debugging Shiny Server. There are two ways to do so.
+Starting with Shiny Server 1.5 (and its move to Node v6), it's possible to use an interactive Node.js debugger while developing or debugging Shiny Server. There are (at least) three ways to do so.
 
 ## Using `--debug`
 
@@ -34,3 +34,13 @@ You can additionally pass `--debug-brk` to pause on startup.
 For more info:
 * https://medium.com/@paul_irish/debugging-node-js-nightlies-with-chrome-devtools-7c4a1b95ae27#.dguew7s9b
 * https://blog.hospodarets.com/nodejs-debugging-in-chrome-devtools
+
+## Using the built-in CLI debugger
+
+Node.js includes its own simple command-line debugger (not unlike R's `browser()`). You can start it like so:
+
+```bash
+sudo bin/node debug lib/main.js [args...]
+```
+
+For details: https://nodejs.org/api/debugger.html
