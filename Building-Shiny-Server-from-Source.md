@@ -32,6 +32,9 @@ cd shiny-server
 mkdir tmp
 cd tmp
 
+# Install our private copy of Node.js
+../external/node/install-node.sh
+
 # Add the bin directory to the path so we can reference node
 DIR=`pwd`
 PATH=$DIR/../bin:$PATH
