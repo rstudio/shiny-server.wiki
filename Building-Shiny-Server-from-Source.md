@@ -4,7 +4,7 @@ RStudio provides some pre-compiled installers for Shiny Server. If you're using 
 
 The following software must be available on the system before continuing:
 
- - `python` 3.6+
+ - Python 3.6+
  - `cmake`
  - `gcc` (as of Shiny Server 1.5, gcc 4.8 or newer is required)
  - `g++` (as of Shiny Server 1.5, g++ 4.8 or newer is required)
