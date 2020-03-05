@@ -6,8 +6,8 @@ The following software must be available on the system before continuing:
 
  - Python 3.6+
  - `cmake`
- - `gcc` (as of Shiny Server 1.5, gcc 4.8 or newer is required)
- - `g++` (as of Shiny Server 1.5, g++ 4.8 or newer is required)
+ - `gcc` (gcc 4.8 or newer is required)
+ - `g++` (g++ 4.8 or newer is required)
  - `git`
  - `R-base-devel` - Many distributions provide two packages when distributing R: one for base R and one "devel" package which is helpful in building extra packages, among other things. In addition to base R, Shiny Server requires many of the components typically included in the "devel" packages, such as `libpng` and `libjpg`. If you're on a platform that doesn't have such a "devel" package, be sure to include these components when installing R.
 
