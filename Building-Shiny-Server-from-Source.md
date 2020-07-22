@@ -54,6 +54,7 @@ mkdir ../build
 sudo make install
 
 # Install default config file
+sudo mkdir -p /etc/shiny-server
 sudo cp ../config/default.config /etc/shiny-server/shiny-server.conf
 ```
 
