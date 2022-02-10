@@ -44,11 +44,10 @@ PATH=$DIR/../bin:$PATH
 cmake -DCMAKE_INSTALL_PREFIX=/usr/local ../
 # Get an error here? Check the "How do I set the cmake Python version?" question below
 
-# Recompile the npm modules included in the project
+# Compile native code and install npm dependencies
 make
 mkdir ../build
 (cd .. && ./bin/npm install)
-(cd .. && ./bin/node ./ext/node/lib/node_modules/npm/node_modules/node-gyp/bin/node-gyp.js rebuild)
 
 # Install the software at the predefined location
 sudo make install
