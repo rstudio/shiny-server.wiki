@@ -5,6 +5,7 @@ RStudio provides some pre-compiled installers for Shiny Server. If you're using 
 The following software must be available on the system before continuing:
 
  - Python 3.6+
+    - If Python 3.12+, `distutils` must be installed as well. This may be available via distro package manager (e.g. Ubuntu has `python3-setuptools`), or else you can install using `pip install setuptools`.
  - `cmake`
  - `gcc` (gcc 4.8 or newer is required)
  - `g++` (g++ 4.8 or newer is required)
