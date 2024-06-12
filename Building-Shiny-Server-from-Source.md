@@ -48,7 +48,7 @@ cmake -DCMAKE_INSTALL_PREFIX=/usr/local ../
 # Compile native code and install npm dependencies
 make
 mkdir ../build
-(cd .. && ./bin/npm install)
+(cd .. && ./bin/npm ci --omit-dev)
 
 # Install the software at the predefined location
 sudo make install
