@@ -1,4 +1,4 @@
-RStudio provides some pre-compiled installers for Shiny Server. If you're using Ubuntu 14.04+ (64 bit) or CentOS/RHEL 6+ (64 bit), or SLES 12, we recommend that you use one of these pre-built installers. If you're on a different distribution or prefer to build from source, these instructions may help.
+RStudio provides some pre-compiled installers for Shiny Server (currently x86-64 only). If you're using a supported version of Ubuntu, RedHat, or SLES, we recommend that you use one of these pre-built installers. If you're on a different distribution or prefer to build from source, these instructions may help.
 
 ## Prerequisites
 
